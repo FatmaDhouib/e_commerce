@@ -1,0 +1,33 @@
+# WordPress core
+wp-admin/
+wp-includes/
+
+# Sensitive config
+wp-config.php
+wp-config-sample.php
+
+# Uploaded media
+wp-content/uploads/
+
+# Cache & logs
+wp-content/cache/
+wp-content/debug.log
+
+# Plugins and themes installed manually
+# (Keep only YOUR custom theme or plugin)
+wp-content/plugins/*
+!wp-content/plugins/your-custom-plugin/
+
+wp-content/themes/*
+!wp-content/themes/your-custom-theme/
+
+# System files
+*.log
+*.sql
+*.tar
+*.zip
+.DS_Store
+
+# IDE files
+/.idea/
+/.vscode/
